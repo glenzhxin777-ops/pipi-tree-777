@@ -1,0 +1,8 @@
+
+{
+  "name": "PIPI Interactive Christmas Tree",
+  "description": "A high-fidelity 3D interactive particle Christmas tree with cinematic bloom, wishing mechanics, and smooth morphing animations. Features a dreamy palette of blue, pink, and white.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
